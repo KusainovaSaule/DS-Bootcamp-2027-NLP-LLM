@@ -1,0 +1,7 @@
+train.csv
+val.csv
+test.csv
+oof_errors.csv
+.ipynb_checkpoints/
+__pycache__/
+.venv/
